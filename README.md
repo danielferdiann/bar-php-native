@@ -8,6 +8,10 @@ Sistem manajemen bar berbasis web sederhana yang dibangun menggunakan **PHP Nati
 
 ## 📸 Screenshots 
 <img width="1891" height="996" alt="Screenshot 2026-01-09 092002" src="https://github.com/user-attachments/assets/fbcc6be4-deb4-4c73-95c2-a28875ad4a96" />
+<img width="1882" height="1004" alt="Screenshot 2026-01-09 092352" src="https://github.com/user-attachments/assets/dcc01a18-9620-495e-963a-440af538581f" />
+<img width="518" height="872" alt="Screenshot 2026-01-09 092438" src="https://github.com/user-attachments/assets/e240fb86-57b7-4381-994f-33e2d7ac2825" />
+<img width="1872" height="998" alt="Screenshot 2026-01-09 092523" src="https://github.com/user-attachments/assets/41e3ce00-21ae-4a2e-86f6-f7def974996c" />
+
 
 ## ✨ Fitur Utama
 
@@ -59,7 +63,7 @@ Jika ingin menjalankan project ini di komputer sendiri, ikuti langkah ini:
 
 ## 👤 Author
 **Daniel Ferdian Napitupulu**
-* GitHub: [Profile GitHub Kamu](https://github.com/danielferdiann)
+* GitHub: [Profile GitHub Saya](https://github.com/danielferdiann)
 
 ---
 *Dibuat untuk tujuan belajar dan pengembangan portofolio.*
